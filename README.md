@@ -15,4 +15,4 @@ A simple currency converter app built with Flutter that converts one currency in
 ## 🚀 How to Run
 1. Clone this repo:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/flutter_currency_converter.git
+   git clone https://github.com/Cowboy-The-Devil/flutter_currency_converter.git
